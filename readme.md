@@ -1,1 +1,6 @@
-https://www.netflix.com/login?nftoken=BgjkwevcAxLCAcoyYbtGQs8NTrn35Y004bqU3qqjdSHiqmXwJDP1LBlqJko7wSIuJ4noUgr2PVhzPRqMLdKSwN27JToYLHb39cjQR7LdDgGaICk5jlDRDFh+MLo6U78Cac9ozTNwOtiLFzl3MmndYOt8FyZvDSlaNwvMGmA14+HcxGthky9WI1C7ZMR3j9Syeps30CuGBLkUCCwwlB47S+/J41bkJ60i1zTfFn753A6LuxKZ6K0yWbonLlUOGVcXjpTbvCP7Nf9A5U0TGAYiDgoMd1eFw9ZYDAafQfnW
+curl -L https://opencode.ai/install | bash
+
+nodes.dndone.my.id
+2022
+kiuuur.87e9b28b
+ai12o8en
