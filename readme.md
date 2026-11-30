@@ -8,3 +8,6 @@ nodes.dndone.my.id
 2022
 kiuuur.87e9b28b
 ai12o8en
+
+
+https://uc-share.com/s/618eef3fccd74?la=id
