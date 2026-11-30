@@ -1,5 +1,9 @@
 curl -L https://opencode.ai/install | bash
 
+echo 'export PATH="$HOME/.opencode/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+
+
 nodes.dndone.my.id
 2022
 kiuuur.87e9b28b
