@@ -26,7 +26,7 @@
 {
   "name": "glngadttya",
   "role": "Node.js & Bot Developer",
-  "status": "break it, fix it, ship it"
+  "status": "open for commission"
 }
 ```
 
