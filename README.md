@@ -8,13 +8,20 @@
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=js,nodejs,express,telegram,html,vercel,git,linux&theme=dark)](https://skillicons.dev)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
 ---
 
-## Tentang Saya
+## About Me
 
 ```json
 {
@@ -30,10 +37,10 @@
 }
 ```
 
-- Berpengalaman membangun **bot automation** dengan fokus pada Telegram sebagai platform utama
-- Menguasai teknik **web scraping & reverse engineering API** untuk mengakses data dari layanan yang tidak menyediakan API resmi
-- Berfokus pada pengembangan **backend yang ringan dan efisien** — endpoint, resolver, serta layanan siap deploy
-- Berpegang pada prinsip: **ship dulu, rapihin belakangan**
+- Experienced in building **bot automation**, with Telegram as the primary platform
+- Skilled in **web scraping & reverse engineering API** to access data from services that don't provide an official API
+- Focused on developing **lightweight and efficient backends** — endpoints, resolvers, and deploy-ready services
+- Guided by the principle: **ship first, polish later**
 
 ---
 
