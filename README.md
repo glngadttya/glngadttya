@@ -4,7 +4,7 @@
 
 </div>
 
-## Tech Stack
+## ⌘ Tech Stack
 
 <div align="center">
 
@@ -14,7 +14,7 @@
 
 ---
 
-## Tentang Saya
+## ◈ Tentang Saya
 
 ```yaml
 name: glngadttya
@@ -27,14 +27,14 @@ focus:
 status: break it, fix it, ship it
 ```
 
-- Berpengalaman membangun **bot automation** dengan fokus pada Telegram sebagai platform utama
-- Menguasai teknik **web scraping & reverse engineering API** untuk mengakses data dari layanan yang tidak menyediakan API resmi
-- Berfokus pada pengembangan **backend yang ringan dan efisien** — endpoint, resolver, serta layanan siap deploy
-- Berpegang pada prinsip: **ship dulu, rapihin belakangan**
+- ▸ Berpengalaman membangun **bot automation** dengan fokus pada Telegram sebagai platform utama
+- ▸ Menguasai teknik **web scraping & reverse engineering API** untuk mengakses data dari layanan yang tidak menyediakan API resmi
+- ▸ Berfokus pada pengembangan **backend yang ringan dan efisien** — endpoint, resolver, serta layanan siap deploy
+- ▸ Berpegang pada prinsip: **ship dulu, rapihin belakangan**
 
 ---
 
-## GitHub Stats
+## ▚ GitHub Stats
 
 <div align="center">
 
@@ -51,7 +51,7 @@ status: break it, fix it, ship it
 
 ---
 
-## Reach Me
+## ✦ Reach Me
 
 <div align="center">
 
