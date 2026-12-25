@@ -34,10 +34,10 @@ focus:
 status: break it, fix it, ship it
 ```
 
-- 🤖 Suka bikin **bot** — otomatisasi semua hal yang bisa dikerjain bot, kenapa dikerjain manual?
-- 🔧 Gemar **scraping & reverse engineering API** — ngulik data dari sumber yang nggak nyediain API resmi
-- 🌐 Sensi ke **backend ringan** — endpoint, resolver, services yang tinggal deploy
-- 🚀 Motto: **ship dulu, rapihin belakangan**
+- 🤖 Berpengalaman membangun **bot automation** dengan fokus pada Telegram sebagai platform utama
+- 🔧 Menguasai teknik **web scraping & reverse engineering API** untuk mengakses data dari layanan yang tidak menyediakan API resmi
+- 🌐 Berfokus pada pengembangan **backend yang ringan dan efisien** — endpoint, resolver, serta layanan siap deploy
+- 🚀 Berpegang pada prinsip: **ship dulu, rapihin belakangan**
 
 ---
 
