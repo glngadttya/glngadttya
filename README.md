@@ -47,10 +47,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=glngadttya&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=glngadttya&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" height="165" alt="langs" />
+<img src="https://github-readme-stats.vercel.app/api?username=glngadttya&show_icons=true&theme=transparent&hide_border=true" height="165" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=glngadttya&layout=compact&theme=transparent&hide_border=true" height="165" alt="langs" />
 
-<img src="https://streak-stats.demolab.com?user=glngadttya&theme=radical&hide_border=true&background=0D1117" height="165" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=glngadttya&theme=transparent&hide_border=true" height="165" alt="streak" />
 
 </div>
 
