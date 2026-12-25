@@ -4,7 +4,7 @@
 
 </div>
 
-## <img src="https://img.shields.io/badge/-wrench-0D1117?style=flat&logo=readme&logoColor=58A6FF" height="20" align="center" alt="Tech Stack" /> Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -14,7 +14,7 @@
 
 ---
 
-## <img src="https://img.shields.io/badge/-brain-0D1117?style=flat&logo=readme&logoColor=58A6FF" height="20" align="center" alt="Tentang Saya" /> Tentang Saya
+## Tentang Saya
 
 ```yaml
 name: glngadttya
@@ -34,7 +34,7 @@ status: break it, fix it, ship it
 
 ---
 
-## <img src="https://img.shields.io/badge/-bar-chart-0D1117?style=flat&logo=readme&logoColor=58A6FF" height="20" align="center" alt="GitHub Stats" /> GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -51,7 +51,7 @@ status: break it, fix it, ship it
 
 ---
 
-## <img src="https://img.shields.io/badge/-globe-0D1117?style=flat&logo=readme&logoColor=58A6FF" height="20" align="center" alt="Reach Me" /> Reach Me
+## Reach Me
 
 <div align="center">
 
