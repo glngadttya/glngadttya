@@ -26,12 +26,6 @@
 {
   "name": "glngadttya",
   "role": "Node.js & Bot Developer",
-  "focus": [
-    "Bot Automation",
-    "Web Scraper & Link Resolver",
-    "REST API & Data Mining",
-    "Simple Web Deployment"
-  ],
   "status": "break it, fix it, ship it"
 }
 ```
