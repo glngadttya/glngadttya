@@ -4,24 +4,17 @@
 
 </div>
 
-## Tech Stack
+## <img src="https://img.shields.io/badge/-wrench-0D1117?style=flat&logo=readme&logoColor=58A6FF" height="20" align="center" alt="Tech Stack" /> Tech Stack
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Telegraf](https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+[![My Skills](https://skillicons.dev/icons?i=js,nodejs,express,telegram,html,vercel,git,linux&theme=dark)](https://skillicons.dev)
 
 </div>
 
 ---
 
-## Tentang Saya
+## <img src="https://img.shields.io/badge/-brain-0D1117?style=flat&logo=readme&logoColor=58A6FF" height="20" align="center" alt="Tentang Saya" /> Tentang Saya
 
 ```yaml
 name: glngadttya
@@ -41,7 +34,7 @@ status: break it, fix it, ship it
 
 ---
 
-## GitHub Stats
+## <img src="https://img.shields.io/badge/-bar-chart-0D1117?style=flat&logo=readme&logoColor=58A6FF" height="20" align="center" alt="GitHub Stats" /> GitHub Stats
 
 <div align="center">
 
@@ -58,7 +51,7 @@ status: break it, fix it, ship it
 
 ---
 
-## Reach Me
+## <img src="https://img.shields.io/badge/-globe-0D1117?style=flat&logo=readme&logoColor=58A6FF" height="20" align="center" alt="Reach Me" /> Reach Me
 
 <div align="center">
 
