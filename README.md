@@ -10,17 +10,17 @@
 name: glngadttya
 role: Node.js & Bot Developer
 focus:
-  - Telegram Bot Automation (Telegraf)
-  - Web Scraper & Link Downloader (Express + Vercel)
-  - Game Data API (Mobile Legends)
-  - Landing Page (HTML/CSS)
+  - Bot Automation (Telegram-first)
+  - Web Scraper & Link Resolver
+  - REST API & Data Mining
+  - Simple Web Deployment
 status: break it, fix it, ship it
 ```
 
-- 🤖 Bikin **bot Telegram** yang auto-react & punya console yang nggak bikin bosen
-- 🔧 Suka **otomatisasi** — kalau bisa dikerjain bot, kenapa dikerjain manual?
-- 🎮 Iseng iseng **Mobile Legends API** — rank data, profile, stats
-- 🚀 Semua project **siap deploy**, biasanya mendarat di Vercel
+- 🤖 Suka bikin **bot** — otomatisasi semua hal yang bisa dikerjain bot, kenapa dikerjain manual?
+- 🔧 Gemar **scraping & reverse engineering API** — ngulik data dari sumber yang nggak nyediain API resmi
+- 🌐 Sensi ke **backend ringan** — endpoint, resolver, services yang tinggal deploy
+- 🚀 Motto: **ship dulu, rapihin belakangan**
 
 ---
 
