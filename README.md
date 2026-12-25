@@ -2,8 +2,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=620&lines=Halo%2C+saya+GLNGADTTYA;Node.js+%2B+Bot+Developer;Automation+%26+Scraper+Enthusiast;Break+Things+.%2F+Build+Things" alt="Typing SVG" />
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa973-3e3d-4f7d-9c3d-b5c40e2e86d5.png" alt="banner" width="100%" />
-
 </div>
 
 ## 🧠 Tentang Saya
