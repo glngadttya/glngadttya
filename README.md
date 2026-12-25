@@ -41,17 +41,6 @@ status: break it, fix it, ship it
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Deskripsi | Stack |
-|---|---|---|
-| ⭐ [telebot-react](https://github.com/glngadttya/telebot-react) | Bot auto reaction Telegram, tampilan console yang nggak bikin bosen | `Node.js` `Telegraf` `Chalk` |
-| 🔗 [ucdriver](https://github.com/glngadttya/ucdriver) | UCDrive link scraper, siap deploy Vercel | `Node.js` `Express` |
-| 🎮 [mlbb](https://github.com/glngadttya/mlbb) | Mobile Legends player data & rank API | `API` `JSON` |
-| 🌐 [happyabib](https://github.com/glngadttya/happyabib) | Simple landing page | `HTML5` |
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
