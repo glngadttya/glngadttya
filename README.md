@@ -12,6 +12,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -28,7 +29,7 @@
   "name": "glngadttya",
   "role": "Node.js & Bot Developer",
   "focus": [
-    "Bot Automation (Telegram-first)",
+    "Bot Automation (Telegram & WhatsApp)",
     "Web Scraper & Link Resolver",
     "REST API & Data Mining",
     "Simple Web Deployment"
@@ -37,7 +38,7 @@
 }
 ```
 
-- Experienced in building **bot automation**, with Telegram as the primary platform
+- Experienced in building **bot automation**, with Telegram & WhatsApp as the primary platforms
 - Skilled in **web scraping & reverse engineering API** to access data from services that don't provide an official API
 - Focused on developing **lightweight and efficient backends** — endpoints, resolvers, and deploy-ready services
 - Guided by the principle: **ship first, polish later**
