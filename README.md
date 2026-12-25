@@ -16,15 +16,18 @@
 
 ## Tentang Saya
 
-```yaml
-name: glngadttya
-role: Node.js & Bot Developer
-focus:
-  - Bot Automation (Telegram-first)
-  - Web Scraper & Link Resolver
-  - REST API & Data Mining
-  - Simple Web Deployment
-status: break it, fix it, ship it
+```json
+{
+  "name": "glngadttya",
+  "role": "Node.js & Bot Developer",
+  "focus": [
+    "Bot Automation (Telegram-first)",
+    "Web Scraper & Link Resolver",
+    "REST API & Data Mining",
+    "Simple Web Deployment"
+  ],
+  "status": "break it, fix it, ship it"
+}
 ```
 
 - Berpengalaman membangun **bot automation** dengan fokus pada Telegram sebagai platform utama
