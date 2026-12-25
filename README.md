@@ -52,10 +52,6 @@
 
 <img src="https://streak-stats.demolab.com?user=glngadttya&theme=radical&hide_border=true&background=0D1117" height="165" alt="streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=glngadttya&theme=radical&no-frame=true&no-bg=true&column=7" width="100%" alt="trophy" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=glngadttya&theme=react-dark&hide_border=true&bg_color=0D1117" width="100%" alt="activity" />
-
 </div>
 
 ---
